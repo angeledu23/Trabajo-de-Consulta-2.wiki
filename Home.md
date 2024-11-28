@@ -1,11 +1,11 @@
-                                                                       TAREA DE CONSULTA
+                                                            TAREA DE CONSULTA
 ****_Nombre:_**** Ángel Eduardo Paredes Aguilar
 
 ****_Docente:_**** Ing. Jorge López Vargas
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-****1. Qué es el método Simpson 1/3?.****
+****1. Qué es el método Simpson 1/3?****
 
 El método de Simpson 1/3 es una técnica de integración numérica que se utiliza para aproximar el valor de integrales definidas. Este método se basa en la idea de aproximar la función a integrar mediante un polinomio de segundo grado (una parábola) que pasa por tres puntos: los extremos del intervalo de integración y el punto medio. Este método es especialmente útil porque proporciona una buena aproximación con un número relativamente pequeño de evaluaciones de la función.
 
